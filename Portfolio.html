@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>My Portfolio</title>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+		<style>
+			* {
+				margin: 0;
+				padding: 0;
+				box-sizing: border-box;
+				font-family: Arial, sans-serif;
+			}
+
+			body {
+				color: #292929;
+				background-color: #e0efee;
+			}
+
+			header {
+				background: #003283;
+				color: white;
+				padding: 15px 40px;
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+			}
+
+			header nav a {
+				color: white;
+				margin-left: 20px;
+				text-decoration: none;
+				transition: color 0.3s;
+			}
+
+			header nav a:hover {
+				color: #38bdf8;
+			}
+
+			.home {
+				display: flex;
+				justify-content: space-between;
+				align-items: center;
+				padding: 60px 40px;
+			}
+
+			.home-text {
+				max-width: 50%;
+			}
+
+			.home-text h1 {
+				font-size: 36px;
+				color: #121924;
+			}
+
+			.home-text h3 {
+				margin: 10px 0;
+				color: #191f27;
+			}
+
+			.btn {
+				display: inline-block;
+				margin-top: 20px;
+				padding: 10px 20px;
+				background: #00235b;
+				color: white;
+				text-decoration: none;
+				border-radius: 5px;
+			}
+
+			.btn:hover {
+				background: #38bdf8;
+			}
+
+			.about, .skills, .projects, .contact {
+				padding: 60px 40px;
+				text-align: center;
+			}
+
+			.about h2,
+			.skills h2,
+			.projects h2,
+			.contact h2 {
+				margin-bottom: 20px;
+				color: #1e293b;
+			}
+			.about-container {
+				max-width: 600px;
+				margin: 0 auto;
+				text-align: left;
+				color: #1c2430;
+			}
+			.skill-container {
+				display: flex;
+				justify-content: center;
+				gap: 20px;
+			}
+
+			.skill-box {
+				background: white;
+				padding: 20px;
+				width: 150px;
+				border-radius: 8px;
+				transition: transform 0.3s;
+			}
+
+			.skill-box:hover {
+				transform: translateY(-5px);
+				background: #e0f2fe;
+			}
+
+			.project-container {
+				display: flex;
+				justify-content: center;
+				gap: 20px;
+			}
+
+			.project-card {
+				background: white;
+				padding: 25px;
+				width: 220px;
+				border-radius: 8px;
+				transition: transform 0.3s;
+			}
+
+			.project-card i {
+				font-size: 30px;
+				margin-bottom: 10px;
+				color: #1e293b;
+			}
+
+			.project-card:hover {
+				transform: translateY(-5px);
+			}
+
+			.socialmedia-icon a {
+				color: #1e293b;
+				font-size: 24px;
+				margin: 0 10px;
+				transition: color 0.3s;
+			}
+
+			.socialmedia-icon a:hover {
+				color: #38bdf8;
+			}
+
+			footer {
+				background: #1e293b;
+				color: white;
+				text-align: center;
+				padding: 15px;
+			}
+		</style>
+	</head>
+	<body>
+		<header>
+			<div>Chathumee</div>
+			<nav>
+				<a href="#home">Home</a>
+				<a href="#about">About</a>
+				<a href="#skills">Skills</a>
+				<a href="#projects">Projects</a>
+				<a href="#contact">Contact</a>
+			</nav>
+		</header>
+		<section id="home" class="home">
+			<div class="home-text">
+				<h1>Chathumee Ransisi</h1>
+				<h3>Undergraduate</h3>
+				<p> I am a motivated computer science student passionate about web development and problem solving using modern technologies.</p>
+				<a href="#contact" class="btn">Contact me</a>
+			</div>
+			<div class="image">
+				<img src="download.jpg" alt="Profile picture">
+			</div>
+		</section>
+		<section id="about" class="about">
+			<h2>About Me</h2>
+			<p>I am an undergraduate student in computer science with a strong interest in software development and web technologies.</p>
+			<div class="about-container">
+				<p><b>Education: </b>Undergraduate University of Jaffna</p>
+				<p><b>Career goals: </b>To become a skilled software engineer and data scientist</p>
+			</div>
+		</section>
+		<section id="skills" class="skills">
+			<h2>Skills</h2>
+			<div class="skill-container">
+				<div class="skill-box">Java</div>
+				<div class="skill-box">Python</div>
+				<div class="skill-box">HTML & CSS</div>
+				<div class="skill-box">JavaScript</div>
+			</div>
+		</section>
+		<section id="projects" class="projects">
+			<h2>Projects</h2>
+			<div class="project-container">
+				<div class="project-card">
+					<i class="fas fa-laptop-code"></i>
+					<h3>Portfolio Website</h3>
+					<p>A responsive personal portfolio using HTML and CSS.</p>
+				</div>
+				<div class="project-card">
+					<i class="fas fa-book-open"></i>
+					<h3>Notevault Website</h3>
+					<p>An educational support website developed using HTML, CSS, JavaScript, and PHP.</p>
+				</div>
+				<div class="project-card">
+					<i class="fas fa-home"></i>
+					<h3>IoT Smart Home Security System</h3>
+					<p>An IoT-based smart home security system developed using Python and sensors.</p>
+				</div>
+			</div>
+		</section>
+		<section id="contact" class="contact">
+			<h2>Contact me</h2>
+			<p>Email: chathumee@gmail.com</p>
+			<p>Phone: 0773463454</p>
+			<div class="socialmedia-icon">
+				<a href="#"><i class="fab fa-linkedin"></i></a>
+				<a href="#"><i class="fab fa-github"></i></a>
+				<a href="#"><i class="fab fa-twitter"></i></a>
+			</div>
+		</section>
+		<footer>
+			<p>&copy; 2025 Chathumee Ransisi. All Rights Reserved.</p>
+		</footer>
+	</body>
+</html>
